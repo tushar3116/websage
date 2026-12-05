@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment variables
+.env
+backend/.env
+
+# Vector store persistence
+backend/app/vectorstore/*
+!backend/app/vectorstore/.gitkeep
+
+# Node / Chrome Extension
+chrome-extension/node_modules/
+chrome-extension/dist/
+chrome-extension/build/
+*.log
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
